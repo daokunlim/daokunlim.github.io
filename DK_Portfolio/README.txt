@@ -1,0 +1,2 @@
+Open index.html in Safari or Chrome. Keep all files together. Original résumé is unchanged and contains personal contact details and company-related metrics; review authorization before public hosting. Research figures are reused from V2; check publisher permissions. Publication links inherited from V2, not independently verified.
+V5: Added seven professional event photographs, with expandable earlier memories and full-image viewing. Review employer disclosure permissions before public hosting.
